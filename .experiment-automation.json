@@ -1,0 +1,10 @@
+{
+  "baseline_branch": "baseline",
+  "component": "kotlin",
+  "experiment_name": "experiment-kotlin-2.3.21",
+  "new_version": "2.3.21",
+  "old_version": "2.3.20",
+  "renovate_pr_number": 3,
+  "renovate_repo": "cdsap/telltale-experiment-automation",
+  "variant_branch": "kotlin-2.3.21"
+}
